@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>IMC Saúde - Seu Guia de Bem-Estar</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="header-container">
+
+        <div class="logo-area">
+          <img
+            class="logo-img"
+            src="img/Gemini_Generated_Image_3j9y333j9y333j9y-removebg-preview.png"
+            alt="IMC Saúde Logo"
+          />
+          </div>
+          
+        <nav>
+          <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#dicas">Dicas</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#calcular" class="btn-primary-header">Calcular IMC</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="inicio">
+
+        <div class="inicio-content">
+            <img class="inicio-img" src="icons/correct.png" alt="" />
+            <p class="p-inicio">FERRAMENTA GRATUITA</p>
+        </div>
+
+
+        <h1 class="inicio-h1">
+            Descubra seu <br>
+            <div class="destaque">Índice de Massa Corporal</div>
+            agora
+        </h1>
+
+
+        <p class="inicio-p">
+          Cuide da sua saúde com precisão. Uma ferramenta simples para monitorar <br>
+          seu bem-estar e alcançar seus objetivos de forma saudável.
+        </p>
+
+
+      </section>
+
+
+
+
+      <section class="form-calcular" id="calcular">
+        <div class="form-div-icon">
+          <img class="form-icon" src="icons/calcular.png" alt="" />
+        </div>
+        <div class="form-div-h2">
+           <h2>Calculadora rápida</h2>
+          <p>Insira seus dados abaixo</p>
+        </div>
+
+        <div class="form-IMC">
+          <form id="form-imc">
+          <label for="peso">Peso (kg)</label>
+          <input
+            type="number"
+            id="peso"
+            placeholder="Ex: 70.5"
+            step="0.1"
+            required
+          />
+
+          <label for="altura">Altura (cm)</label>
+          <input
+            type="number"
+            id="altura"
+            placeholder="Ex: 175"
+            step="1"
+            required
+          />
+          </div>
+
+          <button class="form-button" type="submit">Calcular meu IMC agora</button>
+        </form>
+
+
+       <div id="resultado" class="toast-align-items-center" role="alert" aria-live="assertive" aria-atomic="true">
+  <div class="d-flex">
+    <div class="toast-body">
+       <span id="imc-valor"></span><br />
+       <span id="imc-classificacao"></span>
+    </div>
+      </div>
+    
+  </div>
+</div>
+      </section>
+
+
+
+      <section class="section-dicas" id="dicas">
+        <div class="container-dicas">
+          <h1 class="h1-dicas">Dicas para uma Vida Mais Saudável</h1>
+          <p class="p-dicas">
+            Pequenas mudanças diárias podem transformar sua saúde e bem-estar a
+            longo prazo. <br>Confira algumas recomendações essenciais.
+          </p>
+        </div>
+
+        <div class="dicas-cards">
+          <div class="card" style="width: 18rem">
+            <img
+              src="img/Gemini_Generated_Image_vadt2gvadt2gvadt.png"
+              class="card-img-top"
+              alt="..."
+            />
+
+            <div class="card-body">
+              <h5 class="card-title">Alimentação Equilibrada</h5>
+              <p class="card-text">
+                Priorize alimentos naturais e evite processados. Uma dieta rica
+                em vegetais e proteinas é fundamental.
+              </p>
+              <a href="https://bvsms.saude.gov.br/alimentacao-saudavel/" 
+              class="btn-btn-primary">Ler mais</a>
+            </div>
+          </div>
+
+          <div class="card" style="width: 18rem">
+            <img
+              src="img/Gemini_Generated_Image_kjqtiekjqtiekjqt.png"
+              class="card-img-top"
+              alt="..."
+            />
+
+            <div class="card-body">
+              <h5 class="card-title">Atividade Fisica</h5>
+              <p class="card-text">
+                Mantenha o corpo em movimento. 30 minutos de caminhada diária já
+                fazem uma grande diferença.
+              </p>
+              <a href="https://www.paho.org/pt/topicos/atividade-fisica" 
+              class="btn-btn-primary">Ler mais</a>
+            </div>
+          </div>
+
+          <div class="card" style="width: 18rem">
+            <img
+              src="img/Gemini_Generated_Image_s3pqgps3pqgps3pq.png"
+              class="card-img-top"
+              alt="..."
+            />
+
+            <div class="card-body">
+              <h5 class="card-title">Hidratação Constante</h5>
+              <p class="card-text">
+                Beber água regularmente melhora o funcionamento do organismo e a
+                disposição diária.
+              </p>
+              <a href="https://institucional.ufrrj.br/casst/a-importancia-de-beber-agua-regularmente/" 
+              class="btn-btn-primary">Ler mais</a>
+
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="sobre">
+      <div class="footer-content">
+        <div class="footer-section footer-about">
+          <div class="footer-logo">
+            <img class="logo-footer"
+              src="img/Gemini_Generated_Image_3j9y333j9y333j9y-removebg-preview.png"
+              alt="IMC Saúde Logo"
+            />
+            <h3>IMC Saúde</h3>
+          </div>
+          <p>
+            Sua plataforma confiável para<br>
+            monitoramento de saúde e bem-estar.<br>
+            Calculadoras, dicas e muito mais.
+          </p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Ferramentas</h4>
+          <ul>
+            <li><a href="">Calculadora IMC</a></li>
+            <li><a href="">Cardápio Virtual</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Institucional</h4>
+          <ul>
+            <li><a href="#">Sobre Nós</a></li>
+            <li><a href="#">Política de Privacidade</a></li>
+            <li><a href="#">Termos de Uso</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section footer-contact">
+          <h4>Contato</h4>
+          <p>
+            <a href="mailto:suporte@imcsaude.com">📧 suporte@imcsaude.com</a><br>
+            <a href="tel:08001234567">📱 0800 123 4567</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 IMC Saúde. Todos os direitos reservados.</p>
+        <div class="footer-social">
+          <a href="#" class="social-icon">f</a>
+          <a href="#" class="social-icon">📷</a>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
